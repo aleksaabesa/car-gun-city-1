@@ -1,0 +1,17 @@
+{
+  "name": "Car Gun City",
+  "short_name": "Car Gun City",
+  "description": "Car Gun City — install it like an app.",
+  "id": "/car-gun-city/",
+  "start_url": "/car-gun-city/",
+  "scope": "/car-gun-city/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1b0b2e",
+  "theme_color": "#1b0b2e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
